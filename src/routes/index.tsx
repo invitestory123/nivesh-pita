@@ -302,7 +302,7 @@ function Frame({ children, className = "" }: { children: ReactNode; className?: 
 function Heading({ kicker, title }: { kicker: string; title: string }) {
   return (
     <>
-      <p data-reveal className="smallcaps text-gold/80">
+      <p data-reveal className="smallcaps mx-auto max-w-md leading-relaxed text-gold/80">
         {kicker}
       </p>
       <h3
@@ -1087,9 +1087,9 @@ function Invite() {
           </div>
           <p
             data-hero-meta
-            className="mt-4 font-display text-2xl font-light tracking-[0.34em] text-gold-soft sm:text-3xl sm:tracking-[0.4em]"
+            className="mt-4 font-display text-xl font-light tracking-[0.18em] text-gold-soft sm:text-3xl sm:tracking-[0.24em]"
           >
-            24 · 25 · I · 2027
+            24th &amp; 25th Jan 2027
           </p>
           <p
             data-hero-meta
@@ -1108,7 +1108,7 @@ function Invite() {
           className="absolute right-0 top-0 h-32 w-32 opacity-75 sm:h-48 sm:w-48"
         />
         <div className="relative mx-auto max-w-3xl">
-          <Heading kicker="With Heavenly Grace" title="From Our Grandparents" />
+          <Heading kicker="From Blessings of Our Grandparents" title="A Warm Invitation" />
           <div data-reveal className="mt-12">
             <Frame className="glass px-6 py-10 sm:px-12 sm:py-14">
               <p className="mx-auto max-w-xl font-display text-xl italic leading-relaxed text-gold-soft/90 sm:text-2xl">
